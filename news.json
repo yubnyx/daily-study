@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T18:36+09:00",
+ "at": "2026-12-17T10:54+09:00",
  "items": [
   {
    "g": "국내",
@@ -18,51 +18,58 @@
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "티오리 진트(Xint), 24년간 숨어 있던 오라클 DB 치명적 제로데이 발견",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210285",
-   "d": "2026-12-16"
+   "t": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+   "d": "2026-12-17"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
-   "d": "2026-12-16"
+   "t": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+   "d": "2026-12-17"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
-   "d": "2026-12-16"
+   "t": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+   "d": "2026-12-17"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "새 안드로이드 기기도 안심 못 한다…사전 설치 악성코드 감염 탐지 2배 이상 증가",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210279",
-   "d": "2026-12-16"
+   "t": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+   "d": "2026-12-17"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "u": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "d": "2026-12-16"
+   "t": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "u": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "d": "2026-12-17"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "u": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "d": "2026-12-16"
+   "t": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "u": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "d": "2026-12-17"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "u": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "d": "2026-12-16"
+   "t": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "u": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "d": "2026-12-17"
+  },
+  {
+   "g": "해외",
+   "s": "Dark Reading",
+   "t": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "u": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "d": "2026-12-17"
   },
   {
    "g": "해외",
@@ -72,25 +79,18 @@
    "d": "2026-12-16"
   },
   {
-   "g": "해외",
-   "s": "Dark Reading",
-   "t": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "u": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "g": "실제 공격에 쓰인 취약점",
+   "s": "CISA",
+   "t": "Apple Multiple Products (CVE-2022-32793)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
    "d": "2026-12-16"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "ONLYOFFICE Workspace (CVE-2026-142119)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-   "d": "2026-12-15"
-  },
-  {
-   "g": "실제 공격에 쓰인 취약점",
-   "s": "CISA",
-   "t": "Broadcom VMware vCenter Server (CVE-2026-123903)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-   "d": "2026-12-15"
+   "t": "Apple Multiple Products (CVE-2022-26771)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+   "d": "2026-12-16"
   }
  ]
 }
