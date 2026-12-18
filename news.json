@@ -1,96 +1,96 @@
 {
- "at": "2026-12-17T10:54+09:00",
+ "at": "2026-12-18T09:58+09:00",
  "items": [
   {
    "g": "국내",
    "s": "보호나라",
-   "t": "Oracle 제품 보안 업데이트 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329",
-   "d": "2026-12-16"
+   "t": "Cisco 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
+   "d": "2026-12-17"
   },
   {
    "g": "국내",
    "s": "보호나라",
-   "t": "IIS NET 취약점 보안점검 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
-   "d": "2026-12-16"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+   "t": "Apache 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
    "d": "2026-12-17"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+   "t": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
+   "d": "2026-12-18"
+  },
+  {
+   "g": "국내",
+   "s": "데일리시큐",
+   "t": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210334",
+   "d": "2026-12-18"
+  },
+  {
+   "g": "국내",
+   "s": "데일리시큐",
+   "t": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210332",
    "d": "2026-12-17"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
-   "d": "2026-12-17"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+   "t": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
    "d": "2026-12-17"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "u": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "d": "2026-12-17"
+   "t": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "u": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "d": "2026-12-18"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "u": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "d": "2026-12-17"
+   "t": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "u": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "d": "2026-12-18"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "u": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "t": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "u": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
    "d": "2026-12-17"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "u": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "d": "2026-12-17"
+   "t": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "d": "2026-12-18"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "u": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "d": "2026-12-16"
+   "t": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "d": "2026-12-17"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "Apple Multiple Products (CVE-2022-32793)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-   "d": "2026-12-16"
+   "t": "Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "d": "2026-12-17"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "Apple Multiple Products (CVE-2022-26771)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-   "d": "2026-12-16"
+   "t": "Drupal Core (CVE-2026-154269)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+   "d": "2026-12-17"
   }
  ]
 }
