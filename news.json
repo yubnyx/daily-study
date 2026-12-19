@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T09:51+09:00",
+ "at": "2026-12-20T08:58+09:00",
  "items": [
   {
    "g": "국내",
@@ -18,30 +18,44 @@
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
+   "t": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
    "d": "2026-12-19"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
-   "d": "2026-12-18"
+   "t": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+   "d": "2026-12-19"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210354",
-   "d": "2026-12-18"
+   "t": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+   "d": "2026-12-19"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210353",
-   "d": "2026-12-18"
+   "t": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+   "d": "2026-12-19"
+  },
+  {
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "u": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "d": "2026-12-19"
+  },
+  {
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "d": "2026-12-19"
   },
   {
    "g": "해외",
@@ -49,20 +63,6 @@
    "t": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
    "u": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
    "d": "2026-12-19"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "d": "2026-12-19"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "u": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "d": "2026-12-18"
   },
   {
    "g": "해외",
