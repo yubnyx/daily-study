@@ -1,6 +1,13 @@
 {
- "at": "2026-12-20T08:58+09:00",
+ "at": "2026-12-21T09:40+09:00",
  "items": [
+  {
+   "g": "국내",
+   "s": "보호나라",
+   "t": "Ascensio System 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
+   "d": "2026-12-21"
+  },
   {
    "g": "국내",
    "s": "보호나라",
@@ -10,38 +17,31 @@
   },
   {
    "g": "국내",
-   "s": "보호나라",
-   "t": "SonicWall 제품 보안 업데이트 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336",
-   "d": "2026-12-18"
+   "s": "데일리시큐",
+   "t": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+   "d": "2026-12-21"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
-   "d": "2026-12-19"
+   "t": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+   "d": "2026-12-21"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
-   "d": "2026-12-19"
+   "t": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+   "d": "2026-12-20"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
-   "d": "2026-12-19"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
-   "d": "2026-12-19"
+   "t": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+   "d": "2026-12-20"
   },
   {
    "g": "해외",
