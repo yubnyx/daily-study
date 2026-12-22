@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T11:50+09:00",
+ "at": "2026-12-22T13:24+09:00",
  "items": [
   {
    "g": "국내",
@@ -18,29 +18,43 @@
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "쿤텍, AI 기반 의료기기 공격표면관리 플랫폼 개발…KETI와 핵심기술 실증",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210420",
+   "t": "아파치 트래픽 서버, 취약점 39건 수정…접근 통제 우회 등 2건은 CVSS 10점",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210432",
    "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210418",
+   "t": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210430",
    "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "영국 국세청, 데이터센터 이전 앞두고 패치 미뤘다가 850만 명 개인정보 유출",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210417",
+   "t": "시큐아이, 2027년 보안 트렌드 발표…“AI 공격 속도에 맞춘 자율형 방어체계 부상”",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210429",
    "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "영어교육 플랫폼 리드앤톡 해킹 사고…회원 개인정보 노출 우려",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210416",
+   "t": "준오헤어 홈페이지 해킹…고객 개인정보·상품 주문내역·배송정보 유출",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210428",
+   "d": "2026-12-22"
+  },
+  {
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "u": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "d": "2026-12-22"
+  },
+  {
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "u": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
    "d": "2026-12-22"
   },
   {
@@ -48,20 +62,6 @@
    "s": "The Hacker News",
    "t": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
    "u": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "d": "2026-12-22"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "u": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "d": "2026-12-22"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "u": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
    "d": "2026-12-22"
   },
   {
