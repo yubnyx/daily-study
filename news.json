@@ -1,6 +1,13 @@
 {
- "at": "2026-12-21T09:40+09:00",
+ "at": "2026-12-22T11:50+09:00",
  "items": [
+  {
+   "g": "국내",
+   "s": "보호나라",
+   "t": "F5 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
+   "d": "2026-12-21"
+  },
   {
    "g": "국내",
    "s": "보호나라",
@@ -10,73 +17,66 @@
   },
   {
    "g": "국내",
-   "s": "보호나라",
-   "t": "Node.js 제품 보안 업데이트 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337",
-   "d": "2026-12-18"
+   "s": "데일리시큐",
+   "t": "쿤텍, AI 기반 의료기기 공격표면관리 플랫폼 개발…KETI와 핵심기술 실증",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210420",
+   "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
-   "d": "2026-12-21"
+   "t": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210418",
+   "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
-   "d": "2026-12-21"
+   "t": "영국 국세청, 데이터센터 이전 앞두고 패치 미뤘다가 850만 명 개인정보 유출",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210417",
+   "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
-   "d": "2026-12-20"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
-   "d": "2026-12-20"
+   "t": "영어교육 플랫폼 리드앤톡 해킹 사고…회원 개인정보 노출 우려",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210416",
+   "d": "2026-12-22"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "u": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "d": "2026-12-19"
+   "t": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "u": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "d": "2026-12-22"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "d": "2026-12-19"
+   "t": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "u": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "d": "2026-12-22"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "u": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "d": "2026-12-19"
+   "t": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "u": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "d": "2026-12-22"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "d": "2026-12-19"
+   "t": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "d": "2026-12-22"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "u": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "d": "2026-12-19"
+   "t": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "u": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "d": "2026-12-22"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
