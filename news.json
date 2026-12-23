@@ -1,96 +1,96 @@
 {
- "at": "2026-12-22T13:42+09:00",
+ "at": "2026-12-23T10:42+09:00",
  "items": [
   {
    "g": "국내",
    "s": "보호나라",
-   "t": "F5 제품 보안 업데이트 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
-   "d": "2026-12-21"
+   "t": "VMware 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
+   "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "보호나라",
-   "t": "Ascensio System 제품 보안 업데이트 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
-   "d": "2026-12-21"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210433",
+   "t": "Keycloak 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
    "d": "2026-12-22"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "아파치 트래픽 서버, 취약점 39건 수정…접근 통제 우회 등 2건은 CVSS 10점",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210432",
-   "d": "2026-12-22"
+   "t": "해킹조직 ‘실버폭스’, 텔레그램 피싱으로 공격 범위 확대…밸리 RAT 유포",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210451",
+   "d": "2026-12-23"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210430",
-   "d": "2026-12-22"
+   "t": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+   "d": "2026-12-23"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "시큐아이, 2027년 보안 트렌드 발표…“AI 공격 속도에 맞춘 자율형 방어체계 부상”",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210429",
+   "t": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
+   "d": "2026-12-23"
+  },
+  {
+   "g": "국내",
+   "s": "데일리시큐",
+   "t": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
    "d": "2026-12-22"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "u": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "d": "2026-12-22"
+   "t": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "u": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "d": "2026-12-23"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "u": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "d": "2026-12-22"
+   "t": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "u": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "d": "2026-12-23"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "u": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "t": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "u": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
    "d": "2026-12-22"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "d": "2026-12-22"
+   "t": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "d": "2026-12-23"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-   "u": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "t": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "u": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "d": "2026-12-23"
+  },
+  {
+   "g": "실제 공격에 쓰인 취약점",
+   "s": "CISA",
+   "t": "ServiceNow AI Platform (CVE-2026-138442)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
    "d": "2026-12-22"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "Acronis Backup (CVE-2026-152070)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-   "d": "2026-12-18"
-  },
-  {
-   "g": "실제 공격에 쓰인 취약점",
-   "s": "CISA",
-   "t": "Acronis Backup (CVE-2026-152079)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-   "d": "2026-12-18"
+   "t": "Apple iOS and iPadOS (CVE-2026-145459)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "d": "2026-12-22"
   }
  ]
 }
