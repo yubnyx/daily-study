@@ -6,9 +6,9 @@
 
 **면접 주제, 코딩 테스트, 보안을 하루 조금씩 공부하는 웹페이지**
 
-[![배포](https://github.com/yubnyx/daily-study/actions/workflows/daily.yml/badge.svg)](https://github.com/yubnyx/daily-study/actions/workflows/daily.yml)
+[![배포](https://github.com/yubnyx/dailychip/actions/workflows/daily.yml/badge.svg)](https://github.com/yubnyx/dailychip/actions/workflows/daily.yml)
 
-### [yubnyx.github.io/daily-study](https://yubnyx.github.io/daily-study/)
+### [yubnyx.github.io/dailychip](https://yubnyx.github.io/dailychip/)
 
 설치나 가입 없이 컴퓨터와 휴대폰에서 바로 열립니다.
 
@@ -50,8 +50,8 @@
 내 컴퓨터에서 열기:
 
 ```bash
-git clone https://github.com/yubnyx/daily-study.git
-cd daily-study
+git clone https://github.com/yubnyx/dailychip.git
+cd dailychip
 python3 -m http.server 8000   # http://localhost:8000
 ```
 

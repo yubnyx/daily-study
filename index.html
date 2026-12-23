@@ -674,7 +674,7 @@ const tasks=()=>{const day=iso(),a=[],c=S.cur,r=todo(S,day).length,p=pickLec(S,d
 const week=()=>{const day=iso(),mon=plus(day,-((new Date().getDay()+6)%7));return`<div class="week">${[...'월화수목금토일'].map((x,i)=>{const d=plus(mon,i);return`<span class="${S.rest[d]?'rest':''} ${d===day?'now':''}"${S.log[d]?` aria-label="${x}요일 완료"`:S.rest[d]?` aria-label="${x}요일 쉼"`:''}>${x}${mk(S.log[d])}</span>`}).join('')}</div>`};
 const prog=()=>[['list','면접 주제',Object.keys(S.done).length,L.length],['code','코테',K.filter((_,i)=>S.co[i]?.step===5).length,K.length],['hack','해킹',H.filter((_,i)=>S.hk[i]?.lec&&S.hk[i]?.lab).length,H.length]].map(([v,t,a,b])=>B('tab',`<span>${t}<em>${a}/${b}</em></span>${bar(a,b)}`,`data-i="${v}"`,'prog')).join('');
 // 보안 뉴스: 제목과 링크만. GitHub이 매일 아침 모은 news.json 을 읽는다. 밖에서 온 글이라 esc 와 https 검사를 거친다
-const WEB='https://yubnyx.github.io/daily-study/';let NW=null;
+const WEB='https://yubnyx.github.io/dailychip/';let NW=null;
 const nwItem=x=>`<a class="nw" target="_blank" rel="noopener noreferrer" href="${esc(x.u)}"><b>${esc(x.t)}</b><small>${esc(x.s)}, ${esc(x.d.slice(5).replace('-','/'))}</small></a>`;
 const news=()=>{if(NW===null)return'<p class="sub">불러오는 중입니다.</p>';if(!NW)return`<p class="sub">여기서는 뉴스를 불러오지 못했습니다. <a target="_blank" rel="noopener noreferrer" href="${WEB}">인터넷에서 보기</a></p>`;
  const g=n=>NW.items.filter(x=>x.g===n),more=[...new Set(NW.items.map(x=>x.g))].filter(n=>n!=='국내');
