@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T14:12+09:00",
+ "at": "2026-12-24T10:48+09:00",
  "items": [
   {
    "g": "국내",
@@ -18,79 +18,79 @@
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210462",
+   "t": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
    "d": "2026-12-23"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
+   "t": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
    "d": "2026-12-23"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
+   "t": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
    "d": "2026-12-23"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
+   "t": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
    "d": "2026-12-23"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "u": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "d": "2026-12-23"
+   "t": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "u": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "d": "2026-12-24"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "u": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "d": "2026-12-23"
+   "t": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "u": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "d": "2026-12-24"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "u": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "d": "2026-12-22"
+   "t": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "d": "2026-12-24"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "d": "2026-12-23"
+   "t": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "d": "2026-12-24"
   },
   {
    "g": "해외",
    "s": "Dark Reading",
-   "t": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "u": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "t": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "u": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "d": "2026-12-24"
+  },
+  {
+   "g": "실제 공격에 쓰인 취약점",
+   "s": "CISA",
+   "t": "Quantum CatDV (CVE-2026-156442)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
    "d": "2026-12-23"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "ServiceNow AI Platform (CVE-2026-138442)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-   "d": "2026-12-22"
-  },
-  {
-   "g": "실제 공격에 쓰인 취약점",
-   "s": "CISA",
-   "t": "Apple iOS and iPadOS (CVE-2026-145459)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-   "d": "2026-12-22"
+   "t": "Quantum CatDV (CVE-2026-156441)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "d": "2026-12-23"
   }
  ]
 }
