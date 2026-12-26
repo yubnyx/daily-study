@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T10:43+09:00",
+ "at": "2026-12-26T10:39+09:00",
  "items": [
   {
    "g": "국내",
@@ -18,6 +18,20 @@
   {
    "g": "국내",
    "s": "데일리시큐",
+   "t": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+   "d": "2026-12-25"
+  },
+  {
+   "g": "국내",
+   "s": "데일리시큐",
+   "t": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+   "d": "2026-12-25"
+  },
+  {
+   "g": "국내",
+   "s": "데일리시큐",
    "t": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
    "u": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
    "d": "2026-12-25"
@@ -30,39 +44,25 @@
    "d": "2026-12-25"
   },
   {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
-   "d": "2026-12-25"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
-   "d": "2026-12-25"
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "u": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "d": "2026-12-26"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "u": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "d": "2026-12-25"
+   "t": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "d": "2026-12-26"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "u": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "d": "2026-12-24"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "u": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "d": "2026-12-24"
+   "t": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "d": "2026-12-26"
   },
   {
    "g": "해외",
